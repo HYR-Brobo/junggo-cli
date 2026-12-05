@@ -3,7 +3,7 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "dbcli"
+name = "junggo-cli"
 version = "0.1.0"
 description = "당근마켓·번개장터 통합 매물 검색, 상세 조회, 전체 고해상도 사진 다운로드 및 SSD 스펙 분석 CLI"
 readme = "README.md"
@@ -11,7 +11,7 @@ requires-python = ">=3.10"
 dependencies = []
 
 [project.scripts]
-dbcli = "dbcli.cli:main"
+junggo = "junggo.cli:main"
 
 [tool.setuptools.packages.find]
-include = ["dbcli*"]
+include = ["junggo*"]

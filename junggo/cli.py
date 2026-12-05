@@ -1,4 +1,4 @@
-"""당근·번개장터 통합 CLI 진입점 (`dbcli`)."""
+"""당근·번개장터 통합 CLI 진입점 (`junggo`)."""
 
 from __future__ import annotations
 
@@ -336,7 +336,7 @@ def _cmd_inspect(args: argparse.Namespace) -> int:
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        prog="dbcli",
+        prog="junggo",
         description="당근마켓·번개장터 통합 매물 검색, 상세 조회, 전체 사진 다운로드 및 SSD 스펙 분석 CLI",
     )
     sub = parser.add_subparsers(dest="command", required=True)

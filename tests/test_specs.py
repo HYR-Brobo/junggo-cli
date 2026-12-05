@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import unittest
 
-from dbcli.specs import analyze_ssd_specs
+from junggo.specs import analyze_ssd_specs
 
 
 class TestSsdSpecs(unittest.TestCase):

@@ -5,20 +5,20 @@ from __future__ import annotations
 import json
 import unittest
 
-from dbcli.bunjang import (
+from junggo.bunjang import (
     expand_bunjang_images,
     parse_bunjang_detail_payload,
     parse_bunjang_pid,
     parse_bunjang_search_payload,
 )
-from dbcli.cli import detect_target_platform, filter_and_sort_listings
-from dbcli.daangn import (
+from junggo.cli import detect_target_platform, filter_and_sort_listings
+from junggo.daangn import (
     extract_daangn_short_id,
     parse_daangn_detail_context,
     parse_daangn_search_context,
 )
-from dbcli.http_utils import extract_remix_context, parse_price, sniff_image_ext
-from dbcli.models import ListingSummary
+from junggo.http_utils import extract_remix_context, parse_price, sniff_image_ext
+from junggo.models import ListingSummary
 
 
 class TestHttpUtils(unittest.TestCase):

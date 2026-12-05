@@ -1,4 +1,4 @@
-"""python -m dbcli 실행 진입점."""
+"""python -m junggo 실행 진입점."""
 
 from .cli import main
 
